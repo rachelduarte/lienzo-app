@@ -1,0 +1,9 @@
+{
+  "client_id": "https://rachelduarte.github.io/lienzo-app/cliente.json",
+  "client_name": "Lienzo",
+  "client_uri": "https://rachelduarte.github.io/lienzo-app/",
+  "redirect_uris": ["http://127.0.0.1:47821/volver"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
